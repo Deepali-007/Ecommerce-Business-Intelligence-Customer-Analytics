@@ -74,8 +74,32 @@ Developed two interactive report pages:
 ### Executive Sales Overview
 ![Executive Sales Overview](08_Screenshots/Executive_Sales_Overview.png)
 
+**Developed an interactive executive dashboard to evaluate overall e-commerce sales performance and monitor key business indicators.**
+
+##Key Highlights:
+
+**Monitors key performance indicators (KPIs), including Total Revenue, Total Transactions, Total Customers and Average Order Value.**
+
+**Evaluates monthly revenue trends to identify sales patterns and performance fluctuations.**
+
+**Analyses top-performing products and countries based on revenue contribution.**
+
+**Provides a consolidated view of business performance to support data-driven decision-making.**
+
 ### Customer Analytics
 ![Customer Analytics](08_Screenshots/Customer_Analytics.png)
+
+**Developed an interactive customer analytics dashboard to examine purchasing behaviour, assess customer value and understand customer segmentation using the RFM model.**
+
+##Key Highlights:
+
+**Tracks customer KPIs, including Total Customers, Average Revenue per Customer, Repeat Customers and Average Orders per Customer.**
+
+**Segments customers into meaningful groups, including Champions, Loyal Customers, At Risk and Recent Customers.**
+
+**Identifies high-value customers based on their revenue contribution.**
+
+**Evaluates customer segments through revenue, purchase frequency, recency and monetary value analysis to support customer retention and engagement strategies.**
 
 ## Business Recommendations
 - Focus on high-revenue products to improve product availability and sales performance.
